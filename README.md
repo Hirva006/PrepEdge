@@ -18,39 +18,35 @@ PrepEdge is a full-stack web application designed to help students prepare for t
 
 ## Project Structure
 ```
-prepedge/
-├── server.js               ← Entry point — serves API + frontend
-├── .env.example            ← Environment variable template
-├── package.json
-│
-├── public/                 ← Frontend (served as static files)
-│   ├── index.html
-│   ├── app.js
-│   └── index.css
-│
-├── config/
-│   └── db.js               ← MongoDB connection
-│
-├── models/
-│   ├── User.js
-│   ├── Question.js
-│   └── Session.js
-│
-├── controllers/
-│   ├── authController.js
-│   ├── questionsController.js
-│   └── sessionsController.js
-│
-├── routes/
-│   ├── auth.js             ← /api/auth/*
-│   ├── questions.js        ← /api/questions/*
-│   └── sessions.js         ← /api/sessions/*
-│
-├── middleware/
-│   └── auth.js             ← JWT verification
-│
-└── db/
-    └── seed.js             ← Seeds question bank into MongoDB
+PrepEdge/
+├── index.html                    # Main user interface
+├── index.css                     # Application styles
+├── app.js                        # Frontend logic
+├── README.md                     # Project documentation
+└── backend/                      # Server and API directory
+    ├── server.js                 # Server entry point
+    ├── app.js                    # Express app configuration
+    ├── package.json              # Dependencies and scripts
+    ├── package-lock.json         # Dependency lockfile
+    ├── .env.example              # Environment variable template
+    ├── .gitignore                # Git ignore rules
+    ├── README.md                 # Backend documentation
+    ├── config/
+    │   └── db.js                 # MongoDB connection
+    ├── controllers/
+    │   ├── authController.js     # Authentication handlers
+    │   ├── questionsController.js # Question bank handlers
+    │   └── sessionsController.js  # Practice session handlers
+    ├── db/
+    │   └── seed.js               # Seeds question bank into MongoDB
+    ├── middleware/
+    │   └── auth.js               # JWT verification
+    ├── models/
+    │   ├── Question.js           # Question schema
+    │   ├── Session.js            # Session schema
+    │   └── User.js               # User schema
+    └── routes/                   # API endpoints (/api/auth, /api/questions, /api/sessions)
+
 ```
 
 ## Getting Started
