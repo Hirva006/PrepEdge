@@ -223,7 +223,7 @@ async function nextQ() {
   document
     .getElementById("feedback-panel")
     .scrollIntoView({ behavior: "smooth", block: "center" });
-  showToast("AI feedback generated!");
+  showToast("Response evaluated!");
 
   if (currentQ < loadedQuestions.length - 1) {
     setTimeout(() => {
